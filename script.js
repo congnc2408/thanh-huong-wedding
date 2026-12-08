@@ -265,9 +265,9 @@ document.getElementById("rsvp-form").addEventListener("submit", async (e) => {
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(entry)
       });
-      showToast("Đã gửi xác nhận tới Google Sheets!");
+      showToast("Cảm ơn bạn đã gửi lời chúc!");
     } catch (err) {
-      showToast("Không gửi được tới Google Sheets, đã lưu tạm trên trình duyệt.");
+      showToast("Không gửi được lời chúc.");
     } finally {
       submitBtn.disabled = false;
     }

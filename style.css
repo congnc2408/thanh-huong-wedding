@@ -18,6 +18,8 @@ body {
   font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
+
+
 .thumb-active {
   outline: 2px solid var(--gold-500);
   opacity: 1 !important;
