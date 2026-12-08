@@ -260,6 +260,7 @@ document.getElementById("rsvp-form").addEventListener("submit", async (e) => {
     try {
       await fetch(CONFIG.appsScriptUrl, {
         method: "POST",
+        mode: "no-cors",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(entry)
       });
