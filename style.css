@@ -1,0 +1,39 @@
+:root {
+  --ivory-50: #faf6f0;
+  --ivory-100: #f3ece1;
+  --crimson-700: #8e1b2b;
+  --crimson-900: #6e1320;
+  --charcoal-900: #232020;
+  --taupe-600: #5a5350;
+  --gold-500: #c49a52;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--ivory-50);
+  color: var(--charcoal-900);
+}
+
+.font-serif-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.thumb-active {
+  outline: 2px solid var(--gold-500);
+  opacity: 1 !important;
+}
+
+.toast-enter {
+  animation: toastSlideUp 0.28s ease-out forwards;
+}
+
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
