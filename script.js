@@ -211,7 +211,7 @@ function loadWishes() {
   return [...DEFAULT_WISHES];
 }
 
-let wishes = loadWishes();
+let wishes = [];
 
 function escapeHtml(str) {
   return String(str)
@@ -238,6 +238,18 @@ function renderWishes() {
     `;
   }).join("");
 }
+async function loadWishesFromSheet() {
+  if (!CONFIG.appsScriptUrl) return;
+  try {
+    const res = await fetch(CONFIG.appsScriptUrl);
+    const json = await res.json();
+    if (json && Array.isArray(json.wishes) && json.wishes.length > 0) {
+      wishes = json.wishes;
+      renderWishes();
+    }
+  } catch (err) {}
+}
+loadWishesFromSheet();
 
 document.getElementById("rsvp-form").addEventListener("submit", async (e) => {
   e.preventDefault();
