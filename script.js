@@ -5,7 +5,7 @@ const CONFIG = {
   coupleNames: "Đình Thành & Đinh Thị Hương",
   weddingDateISO: "2026-12-27T13:00:00+07:00",
   // Dán link Google Apps Script /exec vào đây khi bạn muốn lưu RSVP lên Google Sheets:
-  appsScriptUrl: ""
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxkA35p_p82ef9qeA9y-TRsj8SaIz9GVkQslC2Cax6Y6G5BJ4A5gW2Zlj_hsYRT5-v01Q/exec"
 };
 
 // =========================================================
