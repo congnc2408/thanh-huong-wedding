@@ -19,22 +19,19 @@ const CAROUSEL_PHOTOS = [
   { src: "images/photo_02.jpg", caption: "Đính ước bên nhau" },
   { src: "images/photo_03.jpg", caption: "Sắc trắng tinh khôi" },
   { src: "images/photo_04.jpg", caption: "Áo dài truyền thống" },
-  { src: "https://drive.google.com/thumbnail?id=1YaJR5yhfP8GjSkbk_8wpzeU4ZqGK8Z1I&sz=w1600", caption: "Ảnh cưới 05" },
-  { src: "https://drive.google.com/thumbnail?id=162h6lgGY0SkfykHnr1HS-V-4QT8DF8u_&sz=w1600", caption: "Ảnh cưới 06" },
-  { src: "https://drive.google.com/thumbnail?id=1WxCW6FRQWWdiVE9jnTPPhfFUsC7cP19s&sz=w1600", caption: "Ảnh cưới 07" },
+  { src: "https://drive.google.com/thumbnail?id=1H5ILQNt-k8mag43z8T3Ux6fgZG1cfIlp&sz=w1600", caption: "Ảnh cưới 05" },
+  { src: "https://drive.google.com/thumbnail?id=1dO1ryb4Lm47UmnLhb75f8xSOSL_jNCbu&sz=w1600", caption: "Ảnh cưới 06" },
+  { src: "https://drive.google.com/thumbnail?id=1g2s_dbhCSOmrEITcnZRyNXnQaG83CN_h&sz=w1600", caption: "Ảnh cưới 07" },
   { src: "https://drive.google.com/thumbnail?id=1WznlQUVk86CyXIDfkQSWj11I1FJ02kpd&sz=w1600", caption: "Ảnh cưới 08" },
-  { src: "https://drive.google.com/thumbnail?id=1SmKTb7nFkrJCYUHXX9DdQJmFR9eOMxkZ&sz=w1600", caption: "Ảnh cưới 09" },
-  { src: "https://drive.google.com/thumbnail?id=1o0O_Aj0E6V7b9KcCc7C5YiGzpBbByiHZ&sz=w1600", caption: "Ảnh cưới 10" },
-  { src: "https://drive.google.com/thumbnail?id=1mLquAGb9QBHQ4enQMRlQ456ZSSSSsXQf&sz=w1600", caption: "Ảnh cưới 11" },
-  { src: "https://drive.google.com/thumbnail?id=14tVFdsUnBwd8nxRitEgY0kZOuGCJKB3W&sz=w1600", caption: "Ảnh cưới 12" },
-  { src: "https://drive.google.com/thumbnail?id=1FmWdD3faKrUQAwZzsxjBct4qeHhnb9CE&sz=w1600", caption: "Ảnh cưới 13" },
-  { src: "https://drive.google.com/thumbnail?id=1XNZDnJrGskp2pD1NMYNEPsn2lm0-ZpuS&sz=w1600", caption: "Ảnh cưới 14" },
-  { src: "https://drive.google.com/thumbnail?id=1bAYwce5iwRT_99YNl8CyhfhZenhK06r-&sz=w1600", caption: "Ảnh cưới 15" },
+  { src: "https://drive.google.com/thumbnail?id=1hWmP46CwvSrCIl1KsgTNdaLGISw1T9Sb&sz=w1600", caption: "Ảnh cưới 09" },
+  { src: "https://drive.google.com/thumbnail?id=16aIV-CWzEiX0P7HTVh1ozkHVpYeRyin9&sz=w1600", caption: "Ảnh cưới 10" },
+  { src: "https://drive.google.com/thumbnail?id=1_OGdk7OlFB79JVo3bc039UV5irn5TXR2&sz=w1600", caption: "Ảnh cưới 11" },
+  { src: "https://drive.google.com/thumbnail?id=1dw2VusI-vrnM5uOXX-aogca-nph4TBhd&sz=w1600", caption: "Ảnh cưới 12" },
+  { src: "https://drive.google.com/thumbnail?id=1QqvwVismOv_oNvUQZSIHaf_4T8MQCOXd&sz=w1600", caption: "Ảnh cưới 13" },
+  { src: "https://drive.google.com/thumbnail?id=1FSrWhUr7Z3KvBycHkpgBHayFl6TfvCte&sz=w1600", caption: "Ảnh cưới 14" },
+  { src: "https://drive.google.com/thumbnail?id=1GEzmhWm1lHNcR-4K2CwlcDQSG07JqQhM&sz=w1600", caption: "Ảnh cưới 15" },
   { src: "https://drive.google.com/thumbnail?id=19uOqsX_L12ElhqRb8zFvTS9K7dVuu7t9&sz=w1600", caption: "Ảnh cưới 16" },
-  { src: "https://drive.google.com/thumbnail?id=1l2EY9HS7wWwF21d4bFcfg3H0x1aSTH9j&sz=w1600", caption: "Ảnh cưới 17" },
-  { src: "https://drive.google.com/thumbnail?id=1vUV71nSh1Bb64U9pUxYTZnTxaJw_zDrk&sz=w1600", caption: "Ảnh cưới 18" },
-  { src: "https://drive.google.com/thumbnail?id=1vWWSRw0Era_bm1g9UU3yFoLep9m8yY8r&sz=w1600", caption: "Ảnh cưới 19" },
-  { src: "https://drive.google.com/thumbnail?id=1USCDqPFu70qPCUreeDAMXaVDKyNI35ke&sz=w1600", caption: "Ảnh cưới 20" }
+  { src: "https://drive.google.com/thumbnail?id=1kCFQ6r2SRB91jMr7_H_48ksJLL21qlIA&sz=w1600", caption: "Ảnh cưới 17" }
 ];
 
 // =========================================================
